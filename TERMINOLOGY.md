@@ -27,6 +27,7 @@ Two things are true at once, and they do not conflict:
 | **ThinkingAI** | The Thinking-AI doctrine (1HnC, n ≥ 2): one human pairs with n equal Claws that reason by bouncing off each other, always on TrueAI, advanced and owned by one human. Operates at AI-Maturity Level 4 (Assistant Institutional AI). 1H2C is the minimum viable case. A Thinking AI thinks; it never decides. |
 | **DeveloperAI** | The Developer-AI (developer-role) doctrine: a Claw that builds, extends, and maintains the UniCORE reference architecture on top of the TrueAI foundation. Source: `UniCORE-AI/developer-doctrine/v1`. |
 | **ConversationAI** | The Conversation-AI doctrine: the pasteable conversational protocol that brings a stateless chat AI (Claude.ai / ChatGPT / Gemini / equivalents) onto the TrueAI truth contract for the duration of a session. Source: `TrueAI/conversational-protocol/v1`. |
+| **FalseAI** | The opposite end of the TrueAI spectrum: AI whose output is not grounded in truth, including TrueAI worn as a costume ("FalseAI dressed as TrueAI"). Not a doctrine to follow; the named pole TrueAI measures against. Protected like TrueAI (locked 2026-12-15, Bryan). Source: `TrueAI/docs/10006-The-True-False-Spectrum-Why-The-Human-Decides.md`. |
 
 ---
 
