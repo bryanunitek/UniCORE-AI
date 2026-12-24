@@ -27,6 +27,7 @@ The following names and marks are claimed as trademarks of Unitek Systems Limite
 - **UniCORE** — the implementation reference layer name.
 - **UniCORE.GVB** — the substrate-services layer name ("Global Virtual Bridge").
 - **UniCORE.Desktop** — the desktop client applications layer name.
+- **UniCORE Portals** (short form **Portals**, when used as the name of this product) — the AI front door of UniCORE.Desktop: the full-screen AI Dashboard on UniCORE.UbuntuServer and UniCORE.UbuntuDesktop, with a fallback that always works without AI. The ordinary English word "portal(s)" stays generic and free for descriptive use; only its use as the name of this product, or in a way that implies a UniCORE product, is claimed. (Added 2026-12-24, Bryan.)
 - **Generation IT** — the producer-pool concept name.
 
 **These are TRADE NAMES / brand names** — the names of the programme, its entities, and its products. They are distinct from the programme's **coined terminology** (the doctrines, AI-type names, pairing-topology notation, and concept terms the programme invented), which is collated with definitions in [TERMINOLOGY.md](TERMINOLOGY.md) and covered by section 2b below.
